@@ -1,0 +1,14 @@
+{
+    "best_params": {
+        "model__max_depth": null,
+        "model__min_samples_leaf": 1,
+        "model__min_samples_split": 2,
+        "model__n_estimators": 50
+    },
+    "cv_best_f1": NaN,
+    "default_val_f1": 1.0,
+    "tuned_val_f1": 1.0,
+    "default_test_f1": 1.0,
+    "tuned_test_f1": 1.0,
+    "f1_improvement": 0.0
+}
